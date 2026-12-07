@@ -10,7 +10,7 @@
       </a>
     </td>
     <td valign="top" align="center">
-      <img src="https://static2.klipy.com/ii/a8ada81afc59159ea5c8927feffa2e31/84/a0/iqpOdHPERHNUoPux.gif" width="280" alt="Mon image"><br>
+      <img src="https://static2.klipy.com/ii/a8ada81afc59159ea5c8927feffa2e31/84/a0/iqpOdHPERHNUoPux.gif" width="280" alt="Mon image"><img align="top" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F037%2F388%2F056%2Foriginal%2Fgay-men-pride-flag-in-shape-lgbt-pride-flag-png.png&f=1&nofb=1&ipt=c4eb88b4982de3f49fda94110c562a4090eb1dce5c2d1b0379401837f25c7a14&ipo=images" width="120" alt="Gay men's pride flag"><br>
       <img src="https://github-stats-extended.vercel.app/api?username=KaliLugu&rank_icon=github&hide_title=true&show_icons=true&theme=omni" alt="Stats">
     </td>
   </tr>
