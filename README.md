@@ -42,17 +42,24 @@ I use Arch btw
 ![Arch Linux](https://img.shields.io/badge/Archlinux-blue?style=for-the-badge&logo=archlinux)
 ![Static Badge](https://img.shields.io/badge/gay!%20<3-DA69AB?style=for-the-badge)
 
-## C project
+## Homebrew & modding
 
 [![Minicraft3DS](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/Minicraft3DS&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/Minicraft3DS)
-[![libtex3ds](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/libtex3ds&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/libtex3ds)
+[![hbmenu-plus](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/hbmenu-plus&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/hbmenu-plus)
+
+[![open-kt](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/open-kt&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/open-kt)
+[![TrophyLoader](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/TrophyLoader&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/TrophyLoader)
+
+## Tools & templates
 
 [![3ds-vscode-template](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/3ds-vscode-template&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/3ds-vscode-template)
 [![ctr-request](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/ctr-request&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/ctr-request)
 
 [![json2bin](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/json2bin&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/json2bin)
-[![esp32-template](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/esp32-template&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/esp32-template)
+[![TileGrid](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/TileGrid&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/TileGrid)
 
+[![esp32-template](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/esp32-template&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/esp32-template)
 [![espfetch](https://github-stats-extended.vercel.app/api/pin?username=KaliLugu&repo=KaliLugu/espfetch&description_lines_count=1&theme=omni)](https://github.com/KaliLugu/espfetch)
+
 
 </div>
